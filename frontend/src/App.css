@@ -1,0 +1,354 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #202b3c;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: #17243a;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 55px;
+}
+
+.brand-icon {
+  background: #647cf5;
+  padding: 9px 13px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.brand h2 {
+  font-size: 22px;
+}
+
+.sidebar-label {
+  color: #8998ad;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.nav-item {
+  padding: 14px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: #c4cede;
+}
+
+.nav-item.active {
+  background: #344568;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #c4cede;
+  line-height: 1.8;
+}
+
+.sidebar-bottom small {
+  color: #8998ad;
+  font-size: 11px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 35px 45px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.topbar p,
+.section-heading p {
+  color: #8792a3;
+  font-size: 14px;
+}
+
+.profile {
+  background: #647cf5;
+  color: white;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #17243a0a;
+}
+
+.stat-card span {
+  color: #8792a3;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  margin-top: 12px;
+  color: #344568;
+}
+
+.task-section {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #17243a0a;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  margin-bottom: 7px;
+}
+
+.add-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+input,
+select {
+  border: 1px solid #e0e5ed;
+  padding: 13px;
+  border-radius: 8px;
+  background: white;
+  color: #344568;
+  font-size: 14px;
+}
+
+.add-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.add-form button {
+  background: #647cf5;
+  color: white;
+  padding: 0 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.refresh {
+  background: #edf0ff;
+  color: #5369d8;
+  padding: 0 16px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-card {
+  border: 1px solid #e9edf3;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.task-info h3 {
+  font-size: 15px;
+  margin-bottom: 9px;
+}
+
+.finished {
+  text-decoration: line-through;
+  color: #98a2b3;
+}
+
+.check {
+  height: 23px;
+  width: 23px;
+  border: 2px solid #cbd3e0;
+  background: white;
+  color: white;
+  border-radius: 50%;
+}
+
+.check.checked {
+  background: #20b486;
+  border-color: #20b486;
+}
+
+.task-meta {
+  display: flex;
+  gap: 8px;
+}
+
+.priority,
+.status {
+  font-size: 11px;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.priority.high {
+  color: #d94848;
+  background: #fff0f0;
+}
+
+.priority.medium {
+  color: #c28a20;
+  background: #fff8e6;
+}
+
+.priority.low {
+  color: #238b68;
+  background: #e9f8f1;
+}
+
+.status.pending {
+  color: #bd8520;
+  background: #fff8e6;
+}
+
+.status.completed {
+  color: #238b68;
+  background: #e9f8f1;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-actions button {
+  background: #edf0ff;
+  color: #5369d8;
+  padding: 9px 13px;
+}
+
+.task-actions .delete {
+  background: #fff0f0;
+  color: #d94848;
+}
+
+.empty {
+  text-align: center;
+  color: #8792a3;
+  padding: 35px;
+}
+
+.error {
+  color: #d94848;
+  background: #fff0f0;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main-content {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main-content {
+    padding: 18px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .add-form {
+    flex-direction: column;
+  }
+
+  .add-form button {
+    padding: 13px;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .task-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
